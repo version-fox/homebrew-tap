@@ -5,13 +5,13 @@
 class Vfox < Formula
   desc "A cross-platform SDK version manager with a simple cli."
   homepage "https://github.com/version-fox/vfox"
-  version "1.1.0"
+  version "1.1.1"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/version-fox/vfox/releases/download/v1.1.0/vfox_1.1.0_macos_x86_64.tar.gz"
-      sha256 "ac4bcda2224a0f8aedf35e3ae22454dc97cf79b69899f43ef6519255a0feb7f6"
+      url "https://github.com/version-fox/vfox/releases/download/v1.1.1/vfox_1.1.1_macos_x86_64.tar.gz"
+      sha256 "4fd1fd30440296d77f65a590a001345e79ba83b4160c5bff01b73366d3295301"
 
       define_method(:install) do
         bin.install "vfox"
@@ -21,8 +21,8 @@ class Vfox < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/version-fox/vfox/releases/download/v1.1.0/vfox_1.1.0_macos_aarch64.tar.gz"
-      sha256 "9beb733ad636966c6d410c768407c63ffb350106eb23a8151d6fc80b9e84248e"
+      url "https://github.com/version-fox/vfox/releases/download/v1.1.1/vfox_1.1.1_macos_aarch64.tar.gz"
+      sha256 "69eb342c4cddddfd57c24f70e36da72eb42746e8419ba155e2499019198d35a9"
 
       define_method(:install) do
         bin.install "vfox"
@@ -35,8 +35,8 @@ class Vfox < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/version-fox/vfox/releases/download/v1.1.0/vfox_1.1.0_linux_x86_64.tar.gz"
-      sha256 "3b33c3c468b27bc17aecf0d6d3af24fe49fe204972984904a136a47b402a0ee4"
+      url "https://github.com/version-fox/vfox/releases/download/v1.1.1/vfox_1.1.1_linux_x86_64.tar.gz"
+      sha256 "d8a103937b0f883d1ea629da7554e5761b2f55445bb4eccdfebb31f1c1cde159"
       define_method(:install) do
         bin.install "vfox"
         bash_completion.install "completions/bash_autocomplete" => "vfox"
@@ -45,8 +45,8 @@ class Vfox < Formula
       end
     end
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
-      url "https://github.com/version-fox/vfox/releases/download/v1.1.0/vfox_1.1.0_linux_armv7.tar.gz"
-      sha256 "8b2ca7048e380ff44effab1ea236eada6ef53e5202ee1f390e0456b59b5f0616"
+      url "https://github.com/version-fox/vfox/releases/download/v1.1.1/vfox_1.1.1_linux_armv7.tar.gz"
+      sha256 "feda1cd542c7743b2be82ed3dd3c87046e6bb7f603f375e42faadeec82537da4"
       define_method(:install) do
         bin.install "vfox"
         bash_completion.install "completions/bash_autocomplete" => "vfox"
@@ -55,8 +55,8 @@ class Vfox < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/version-fox/vfox/releases/download/v1.1.0/vfox_1.1.0_linux_aarch64.tar.gz"
-      sha256 "e702e057dfe588200727dfb3cf786d181b13f015cbcc9e13679a3edcfd07e430"
+      url "https://github.com/version-fox/vfox/releases/download/v1.1.1/vfox_1.1.1_linux_aarch64.tar.gz"
+      sha256 "5f05788b38bb8c72ee4d7ddbdb31fc0445d058b7768a1279521115c59e17dc71"
       define_method(:install) do
         bin.install "vfox"
         bash_completion.install "completions/bash_autocomplete" => "vfox"
